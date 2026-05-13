@@ -1,0 +1,15 @@
+{
+  "PLATFORM_ADDONS": [
+    {
+      "id": "addon_one",
+      "name": "Add-on Product One",
+      "price": 0
+    },
+    {
+      "id": "addon_two",
+      "name": "Add-on Product Two",
+      "price": 0
+    }
+  ],
+  "_note": "Replace PLATFORM_ADDONS with your actual add-on products. Each item needs id, name, price."
+}

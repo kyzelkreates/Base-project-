@@ -1,0 +1,9 @@
+{
+  "_note": "Add your PayPal / Stripe payment links here. Key = product id, value = { paypal: url } or { stripe: url }",
+  "addon_one": {
+    "paypal": "https://www.paypal.com/ncp/payment/YOUR_LINK_HERE"
+  },
+  "addon_two": {
+    "paypal": "https://www.paypal.com/ncp/payment/YOUR_LINK_HERE"
+  }
+}
